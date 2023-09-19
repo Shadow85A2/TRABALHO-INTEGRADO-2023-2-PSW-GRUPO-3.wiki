@@ -72,4 +72,14 @@ Confirmar Pizza |   | X
 </body>
 </html>
 
+# Telas a projetar
+
+* Tela de login
+* Tela de cadastro
+* Tela de cardápio
+* Tela de escolha de sabores
+* Tela de ingredientes adicionais
+* Tela de finalização do pedido
+* Tela de pagamento
+
 
