@@ -1,1 +1,1 @@
-**Pizza pra Galera - Wiki**
+# **Pizza pra Galera - Wiki**
