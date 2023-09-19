@@ -7,7 +7,7 @@ Com a grande crescente do mercado de delivery, principalmente após a pandemia g
 # Processo de Negócio Principal
 O usuário entra no sistema e escolhe o tamanho da pizza, quantidade de sabores e sabores, que serão catalogados pelos administradores das pizzarias. O cliente poderá acrescentar ingredientes a sua pizza. Após escolher a pizza e o estabelecimento que irá comprar, o cliente terá uma tela de comentários onde poderá fazer observações para o fornecedor. O usuário confirma a pizza que deseja e o método de pagamento, que terá um menu de opções. Quando o pagamento for confirmado o cliente será notificado e saberá o tempo até a pizza ficar pronta. O fornecedor confirmará se a pizza está pronta ou não. 
 
-#Entidades
+# Entidades
 * Cliente **(Victor)**
 * Pizza **(Caique)**
 * Ingrediente **(Pedro)**
@@ -21,6 +21,17 @@ O usuário entra no sistema e escolhe o tamanho da pizza, quantidade de sabores 
 * Manter Produto **(CRUD)**
 * Manter Carrinho **(CRUD)**
 * Fazer Login **(CRUD)**
+
+#  Telas a projetar
+
+* Tela de login
+* Tela de cadastro
+* Tela de cardápio
+* Tela de escolha de sabores
+* Tela de ingredientes adicionais
+* Tela de finalização do pedido
+* Tela de pagamento
+
 
 # Matriz CRUD
 <html>
@@ -71,15 +82,4 @@ Confirmar Pizza |   | X
 </div></div><div class="OutlineElement Ltr SCXW234367356 BCX0" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="Paragraph SCXW234367356 BCX0" paraid="617538866" paraeid="{cfaea2f7-c552-463a-9110-2adde6d6296b}{14}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow-wrap: break-word; white-space: pre-wrap; font-weight: normal; font-style: normal; vertical-align: baseline; font-kerning: none; background-color: transparent; color: windowtext; text-align: left; text-indent: 0px;"><span data-contrast="auto" xml:lang="PT-BR" lang="PT-BR" class="TextRun SCXW234367356 BCX0" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-variant-ligatures: none !important; font-size: 11pt; line-height: 19.425px; font-family: Calibri, Calibri_EmbeddedFont, Calibri_MSFontService, sans-serif;"><span class="NormalTextRun SCXW234367356 BCX0" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent;"></span></span><span class="EOP SCXW234367356 BCX0" data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 11pt; line-height: 19.425px; font-family: Calibri, Calibri_EmbeddedFont, Calibri_MSFontService, sans-serif;"> </span></p></div><!--EndFragment-->
 </body>
 </html>
-
-# Telas a projetar
-
-* Tela de login
-* Tela de cadastro
-* Tela de cardápio
-* Tela de escolha de sabores
-* Tela de ingredientes adicionais
-* Tela de finalização do pedido
-* Tela de pagamento
-
 
